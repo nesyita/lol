@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ce2eff",
+                        "background-light": "#f8f5f8",
+                        "background-dark": "#1e0f23",
+                        "neon-cyan": "#00f3ff",
+                        "neon-yellow": "#fff000",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glitch-border {
+            box-shadow: 4px 4px 0px 0px #ce2eff;
+        }
+        .scanline {
+            background: linear-gradient(to bottom, rgba(255,255,255,0) 50%, rgba(0,0,0,0.1) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+        }
+        .rotated-card {
+            transform: rotate(-1.5deg);
+        }
+        .rotated-card-alt {
+            transform: rotate(1deg);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased text-white min-h-screen">
+<div class="relative flex h-auto min-h-screen w-full flex-col overflow-x-hidden pb-24">
+<!-- TopAppBar -->
+<div class="flex items-center bg-transparent p-4 pb-2 justify-between z-20">
+<div class="text-primary flex size-12 shrink-0 items-center justify-center bg-primary/10 rounded-xl">
+<span class="material-symbols-outlined text-3xl">sports_esports</span>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-tight flex-1 text-center uppercase italic">
+                Jinx Arena <span class="text-primary font-black">v1.0</span>
+</h2>
+<div class="flex w-12 items-center justify-end">
+<button class="flex size-10 cursor-pointer items-center justify-center rounded-xl bg-background-dark/50 backdrop-blur-md border border-primary/30 text-white">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+</div>
+</div>
+<!-- Hero Section / HeaderImage -->
+<div class="px-4 py-2 relative">
+<div class="relative overflow-visible">
+<!-- Decorative Spray Paint Background -->
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-primary/20 rounded-full blur-3xl"></div>
+<div class="bg-cover bg-center flex flex-col justify-end overflow-hidden rounded-xl min-h-[400px] glitch-border relative border-2 border-white/10" data-alt="Vibrant arcade illustration of Jinx with neon highlights" style='background-image: linear-gradient(180deg, rgba(30, 15, 35, 0) 40%, rgba(30, 15, 35, 0.9) 100%), url("https://lh3.googleusercontent.com/aida-public/AB6AXuAy6QRynDCCX15eYogNVOoJyzm173JH-GW7GthR5KBs9KaXf5mJIoJvWWXssQzKH8Km9XvlfkUzd-UflBpBYKsUB4Zpeb_ICDiEKt40jN2zsjB2SyePoEOsZe3QzkhdzPiCesQN1TssWOWk7oCEN1UGmXtrWsOh_AvEnPYA_xESIzXUoULwwZwDDImQWxHzkdAtI8AOpqdnfvhiDL7Lbbd_eCgeNdayht68SbUSLScSoRcNSASzG9IpCo3MB4I-xLENSGjDrcDD-ho");'>
+<!-- Scanline Overlay -->
+<div class="absolute inset-0 scanline opacity-20"></div>
+<!-- Hero Content -->
+<div class="flex flex-col p-6 z-10 relative">
+<div class="flex gap-2 mb-2">
+<span class="bg-neon-cyan text-black text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-widest">Online</span>
+<span class="bg-primary text-white text-[10px] font-bold px-2 py-0.5 rounded uppercase tracking-widest italic">Ranked</span>
+</div>
+<h1 class="text-white text-5xl font-black leading-none tracking-tighter uppercase italic -ml-1">
+                            ARCADE<br/>
+<span class="text-primary">JINX</span><br/>
+                            ARENA
+                        </h1>
+</div>
+</div>
+<!-- Floating X element -->
+<div class="absolute -bottom-4 -right-2 text-neon-yellow text-6xl font-black select-none opacity-50">X</div>
+</div>
+</div>
+<!-- Headline & Body -->
+<div class="px-4 pt-6 space-y-2">
+<h3 class="text-neon-cyan text-sm font-bold tracking-[0.2em] uppercase text-center">Bienvenida a la Arena</h3>
+<p class="text-white/80 text-base font-medium leading-relaxed text-center px-6">
+                ¡Desata el caos en la Grieta y domina las máquinas antes de que el Game Over te alcance!
+            </p>
+</div>
+<!-- Bento Stats Section -->
+<div class="grid grid-cols-2 gap-3 px-4 py-6">
+<div class="bg-primary/10 border border-primary/30 p-4 rounded-xl rotated-card">
+<p class="text-[10px] uppercase font-bold text-primary tracking-widest">Nivel Actual</p>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-black text-white italic leading-none">MAX</span>
+<span class="material-symbols-outlined text-primary text-sm">trending_up</span>
+</div>
+</div>
+<div class="bg-white/5 border border-white/10 p-4 rounded-xl rotated-card-alt">
+<p class="text-[10px] uppercase font-bold text-neon-yellow tracking-widest">Top Score</p>
+<div class="flex items-baseline gap-1">
+<span class="text-2xl font-black text-white italic leading-none">999,999</span>
+</div>
+</div>
+</div>
+<!-- Primary CTA -->
+<div class="flex px-4 py-4 relative">
+<div class="absolute -inset-1 bg-primary/30 blur-xl rounded-xl"></div>
+<button class="flex min-w-[84px] cursor-pointer items-center justify-center overflow-hidden rounded-xl h-16 px-5 flex-1 bg-primary text-white text-xl font-black leading-normal tracking-widest uppercase italic glitch-border relative active:translate-y-1 transition-transform">
+<span class="material-symbols-outlined mr-3 text-3xl">play_arrow</span>
+<span class="truncate">¡JUGAR AHORA!</span>
+</button>
+</div>
+<!-- Server Status Footer -->
+<div class="flex items-center justify-center gap-2 px-4 py-2 opacity-60">
+<div class="size-2 rounded-full bg-neon-cyan animate-pulse"></div>
+<p class="text-[10px] font-bold tracking-[0.3em] uppercase">Server Status: Activo</p>
+</div>
+<!-- Navigation Bar (iOS Style Floating) -->
+<div class="fixed bottom-6 left-1/2 -translate-x-1/2 w-[90%] max-w-[400px] z-50">
+<div class="bg-background-dark/80 backdrop-blur-xl border border-white/10 rounded-2xl flex items-center justify-between px-6 py-3 shadow-2xl">
+<button class="text-primary flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-2xl">home</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Inicio</span>
+</button>
+<button class="text-white/40 flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-2xl">trophy</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Eventos</span>
+</button>
+<button class="text-white/40 flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-2xl">storefront</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Tienda</span>
+</button>
+<button class="text-white/40 flex flex-col items-center gap-1">
+<span class="material-symbols-outlined text-2xl">person_filled</span>
+<span class="text-[9px] font-bold uppercase tracking-tighter">Perfil</span>
+</button>
+</div>
+</div>
+</div>
+</body></html>
